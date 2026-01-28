@@ -1,0 +1,23 @@
+{
+  "/Users/whisperwire/InvisibleShield/invisguard/WhisperGuardian/UI/GuardianView.swift" : {
+    "const-values" : "/Users/whisperwire/InvisibleShield/invisguard/build/invisguard.build/Debug/invisguard.build/Objects-normal/arm64/GuardianView-ca3aea6a13625195276549748e254a77.swiftconstvalues",
+    "dependencies" : "/Users/whisperwire/InvisibleShield/invisguard/build/invisguard.build/Debug/invisguard.build/Objects-normal/arm64/GuardianView-ca3aea6a13625195276549748e254a77.d",
+    "diagnostics" : "/Users/whisperwire/InvisibleShield/invisguard/build/invisguard.build/Debug/invisguard.build/Objects-normal/arm64/GuardianView-ca3aea6a13625195276549748e254a77.dia",
+    "object" : "/Users/whisperwire/InvisibleShield/invisguard/build/invisguard.build/Debug/invisguard.build/Objects-normal/arm64/GuardianView-ca3aea6a13625195276549748e254a77.o",
+    "swift-dependencies" : "/Users/whisperwire/InvisibleShield/invisguard/build/invisguard.build/Debug/invisguard.build/Objects-normal/arm64/GuardianView-ca3aea6a13625195276549748e254a77.swiftdeps"
+  },
+  "/Users/whisperwire/InvisibleShield/invisguard/WhisperGuardian/UI/Styles.swift" : {
+    "const-values" : "/Users/whisperwire/InvisibleShield/invisguard/build/invisguard.build/Debug/invisguard.build/Objects-normal/arm64/Styles-5b95944f16089fc987b598ca4c989f4c.swiftconstvalues",
+    "dependencies" : "/Users/whisperwire/InvisibleShield/invisguard/build/invisguard.build/Debug/invisguard.build/Objects-normal/arm64/Styles-5b95944f16089fc987b598ca4c989f4c.d",
+    "diagnostics" : "/Users/whisperwire/InvisibleShield/invisguard/build/invisguard.build/Debug/invisguard.build/Objects-normal/arm64/Styles-5b95944f16089fc987b598ca4c989f4c.dia",
+    "object" : "/Users/whisperwire/InvisibleShield/invisguard/build/invisguard.build/Debug/invisguard.build/Objects-normal/arm64/Styles-5b95944f16089fc987b598ca4c989f4c.o",
+    "swift-dependencies" : "/Users/whisperwire/InvisibleShield/invisguard/build/invisguard.build/Debug/invisguard.build/Objects-normal/arm64/Styles-5b95944f16089fc987b598ca4c989f4c.swiftdeps"
+  },
+  "/Users/whisperwire/InvisibleShield/invisguard/invisguard/ContentView.swift" : {
+    "const-values" : "/Users/whisperwire/InvisibleShield/invisguard/build/invisguard.build/Debug/invisguard.build/Objects-normal/arm64/ContentView.swiftconstvalues",
+    "dependencies" : "/Users/whisperwire/InvisibleShield/invisguard/build/invisguard.build/Debug/invisguard.build/Objects-normal/arm64/ContentView.d",
+    "diagnostics" : "/Users/whisperwire/InvisibleShield/invisguard/build/invisguard.build/Debug/invisguard.build/Objects-normal/arm64/ContentView.dia",
+    "object" : "/Users/whisperwire/InvisibleShield/invisguard/build/invisguard.build/Debug/invisguard.build/Objects-normal/arm64/ContentView.o",
+    "swift-dependencies" : "/Users/whisperwire/InvisibleShield/invisguard/build/invisguard.build/Debug/invisguard.build/Objects-normal/arm64/ContentView.swiftdeps"
+  }
+}

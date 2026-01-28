@@ -8,7 +8,7 @@
 	<true/>
 	<key>keychain-access-groups</key>
 	<array>
-		<string>$(AppIdentifierPrefix)com.whisperwire.invisguard</string>
+		<string>$(AppIdentifierPrefix)com.matthall.invisguard</string>
 	</array>
 </dict>
 </plist>

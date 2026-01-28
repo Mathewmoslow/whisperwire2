@@ -40,9 +40,9 @@ final class KeychainManager {
     static let shared = KeychainManager()
 
     // MARK: - Constants
-    private let vaultKeyTag = "com.whisperwire.invisguard.vaultKey"
+    private let vaultKeyTag = "WhisperWire.InvisibleShield.vaultKey"
     private let keyLength = 32 // 256 bits for AES-256
-    private let service = "com.whisperwire.invisguard"
+    private let service = "WhisperWire.InvisibleShield"
 
     private init() {}
 

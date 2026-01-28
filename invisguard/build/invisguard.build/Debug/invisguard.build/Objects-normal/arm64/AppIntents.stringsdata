@@ -1,0 +1,40 @@
+{
+  "source": "/Users/whisperwire/InvisibleShield/invisguard/WhisperGuardian/Core/AppIntents.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "Start Focus Session",
+        "location": {
+          "startingColumn": 49,
+          "startingLine": 5
+        }
+      },
+      {
+        "comment": "",
+        "key": "Duration in Minutes",
+        "location": {
+          "startingColumn": 23,
+          "startingLine": 7
+        }
+      },
+      {
+        "comment": "",
+        "key": "Whisper Focus",
+        "location": {
+          "startingColumn": 49,
+          "startingLine": 22
+        }
+      },
+      {
+        "comment": "",
+        "key": "Minutes",
+        "location": {
+          "startingColumn": 23,
+          "startingLine": 24
+        }
+      }
+    ]
+  },
+  "version": 1
+}

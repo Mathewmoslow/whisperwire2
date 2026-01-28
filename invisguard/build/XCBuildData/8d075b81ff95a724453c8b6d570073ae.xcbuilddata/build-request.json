@@ -1,0 +1,68 @@
+{
+  "buildCommand" : {
+    "command" : "prepareForIndexing",
+    "enableIndexBuildArena" : false,
+    "targets" : null
+  },
+  "configuredTargets" : [
+    {
+      "guid" : "9de47d8c6b2e4ffc79a4de82887bd1676a04af8586e9d1e5d68385bef3f8e77d"
+    },
+    {
+      "guid" : "9de47d8c6b2e4ffc79a4de82887bd16740d147109fe8ec7bdd57edc431539fb9"
+    },
+    {
+      "guid" : "9de47d8c6b2e4ffc79a4de82887bd167887ceabccc8864c7e8c32be40156db5d"
+    }
+  ],
+  "containerPath" : "/Users/whisperwire/InvisibleShield/invisguard/invisguard.xcodeproj",
+  "continueBuildingAfterErrors" : true,
+  "dependencyScope" : "workspace",
+  "enableIndexBuildArena" : false,
+  "hideShellScriptEnvironment" : false,
+  "parameters" : {
+    "action" : "build",
+    "activeArchitecture" : "arm64",
+    "activeRunDestination" : {
+      "disableOnlyActiveArch" : false,
+      "platform" : "macosx",
+      "sdk" : "macosx26.2",
+      "sdkVariant" : "macos",
+      "supportedArchitectures" : [
+        "arm64e",
+        "arm64",
+        "x86_64"
+      ],
+      "targetArchitecture" : "arm64"
+    },
+    "arenaInfo" : {
+      "buildIntermediatesPath" : "",
+      "buildProductsPath" : "",
+      "derivedDataPath" : "/Users/whisperwire/Library/Developer/Xcode/DerivedData",
+      "indexDataStoreFolderPath" : "/Users/whisperwire/Library/Developer/Xcode/DerivedData/invisguard-fqhsdlzlbxzajmdeynodrjaunnbh/Index.noindex/DataStore",
+      "indexEnableDataStore" : true,
+      "indexPCHPath" : "/Users/whisperwire/Library/Developer/Xcode/DerivedData/invisguard-fqhsdlzlbxzajmdeynodrjaunnbh/Index.noindex/PrecompiledHeaders",
+      "pchPath" : ""
+    },
+    "configurationName" : "Debug",
+    "overrides" : {
+      "synthesized" : {
+        "table" : {
+          "CLANG_COVERAGE_MAPPING" : "YES",
+          "CLANG_PROFILE_DATA_DIRECTORY" : "/Users/whisperwire/Library/Developer/Xcode/DerivedData/invisguard-fqhsdlzlbxzajmdeynodrjaunnbh/CodeCoverage/ProfileData",
+          "ENABLE_PREVIEWS" : "NO",
+          "ENABLE_XOJIT_PREVIEWS" : "NO",
+          "ONLY_ACTIVE_ARCH" : "YES",
+          "TOOLCHAINS" : "com.apple.dt.toolchain.Metal.32023 $(inherited)"
+        }
+      }
+    }
+  },
+  "qos" : "default",
+  "schemeCommand" : "launch",
+  "showNonLoggedProgress" : true,
+  "useDryRun" : true,
+  "useImplicitDependencies" : true,
+  "useLegacyBuildLocations" : false,
+  "useParallelTargets" : true
+}

@@ -1,0 +1,32 @@
+{
+  "source": "/Users/whisperwire/InvisibleShield/invisguard/WhisperGuardian/UI/DefenseGameView.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "Whisper Defense: Protect the Core",
+        "location": {
+          "startingColumn": 18,
+          "startingLine": 10
+        }
+      },
+      {
+        "comment": "",
+        "key": "Wave: %lld | Core Health: %lld%%",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 34
+        }
+      },
+      {
+        "comment": "",
+        "key": "Deploy Hero (Add Block)",
+        "location": {
+          "startingColumn": 24,
+          "startingLine": 25
+        }
+      }
+    ]
+  },
+  "version": 1
+}

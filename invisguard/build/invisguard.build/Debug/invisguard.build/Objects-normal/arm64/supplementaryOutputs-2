@@ -1,0 +1,23 @@
+{
+  "/Users/whisperwire/InvisibleShield/invisguard/WhisperGuardian/Core/AppIntents.swift" : {
+    "const-values" : "/Users/whisperwire/InvisibleShield/invisguard/build/invisguard.build/Debug/invisguard.build/Objects-normal/arm64/AppIntents-dabadd66aeec9741841be6ca029d1acf.swiftconstvalues",
+    "dependencies" : "/Users/whisperwire/InvisibleShield/invisguard/build/invisguard.build/Debug/invisguard.build/Objects-normal/arm64/AppIntents-dabadd66aeec9741841be6ca029d1acf.d",
+    "diagnostics" : "/Users/whisperwire/InvisibleShield/invisguard/build/invisguard.build/Debug/invisguard.build/Objects-normal/arm64/AppIntents-dabadd66aeec9741841be6ca029d1acf.dia",
+    "object" : "/Users/whisperwire/InvisibleShield/invisguard/build/invisguard.build/Debug/invisguard.build/Objects-normal/arm64/AppIntents-dabadd66aeec9741841be6ca029d1acf.o",
+    "swift-dependencies" : "/Users/whisperwire/InvisibleShield/invisguard/build/invisguard.build/Debug/invisguard.build/Objects-normal/arm64/AppIntents-dabadd66aeec9741841be6ca029d1acf.swiftdeps"
+  },
+  "/Users/whisperwire/InvisibleShield/invisguard/invisguard/Persistence.swift" : {
+    "const-values" : "/Users/whisperwire/InvisibleShield/invisguard/build/invisguard.build/Debug/invisguard.build/Objects-normal/arm64/Persistence.swiftconstvalues",
+    "dependencies" : "/Users/whisperwire/InvisibleShield/invisguard/build/invisguard.build/Debug/invisguard.build/Objects-normal/arm64/Persistence.d",
+    "diagnostics" : "/Users/whisperwire/InvisibleShield/invisguard/build/invisguard.build/Debug/invisguard.build/Objects-normal/arm64/Persistence.dia",
+    "object" : "/Users/whisperwire/InvisibleShield/invisguard/build/invisguard.build/Debug/invisguard.build/Objects-normal/arm64/Persistence.o",
+    "swift-dependencies" : "/Users/whisperwire/InvisibleShield/invisguard/build/invisguard.build/Debug/invisguard.build/Objects-normal/arm64/Persistence.swiftdeps"
+  },
+  "/Users/whisperwire/InvisibleShield/invisguard/invisguard/invisguardApp.swift" : {
+    "const-values" : "/Users/whisperwire/InvisibleShield/invisguard/build/invisguard.build/Debug/invisguard.build/Objects-normal/arm64/invisguardApp.swiftconstvalues",
+    "dependencies" : "/Users/whisperwire/InvisibleShield/invisguard/build/invisguard.build/Debug/invisguard.build/Objects-normal/arm64/invisguardApp.d",
+    "diagnostics" : "/Users/whisperwire/InvisibleShield/invisguard/build/invisguard.build/Debug/invisguard.build/Objects-normal/arm64/invisguardApp.dia",
+    "object" : "/Users/whisperwire/InvisibleShield/invisguard/build/invisguard.build/Debug/invisguard.build/Objects-normal/arm64/invisguardApp.o",
+    "swift-dependencies" : "/Users/whisperwire/InvisibleShield/invisguard/build/invisguard.build/Debug/invisguard.build/Objects-normal/arm64/invisguardApp.swiftdeps"
+  }
+}

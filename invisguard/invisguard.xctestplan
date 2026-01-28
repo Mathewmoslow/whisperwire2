@@ -1,0 +1,38 @@
+{
+  "configurations" : [
+    {
+      "id" : "E405F809-8DAD-403D-88BD-F45D31F5C99E",
+      "name" : "Test Scheme Action",
+      "options" : {
+
+      }
+    }
+  ],
+  "defaultOptions" : {
+    "performanceAntipatternCheckerEnabled" : true,
+    "targetForVariableExpansion" : {
+      "containerPath" : "container:invisguard.xcodeproj",
+      "identifier" : "9C2D6FE72F246F2500899600",
+      "name" : "invisguard"
+    }
+  },
+  "testTargets" : [
+    {
+      "parallelizable" : true,
+      "target" : {
+        "containerPath" : "container:invisguard.xcodeproj",
+        "identifier" : "9C2D6FFA2F246F2600899600",
+        "name" : "invisguardTests"
+      }
+    },
+    {
+      "parallelizable" : true,
+      "target" : {
+        "containerPath" : "container:invisguard.xcodeproj",
+        "identifier" : "9C2D70042F246F2600899600",
+        "name" : "invisguardUITests"
+      }
+    }
+  ],
+  "version" : 1
+}
