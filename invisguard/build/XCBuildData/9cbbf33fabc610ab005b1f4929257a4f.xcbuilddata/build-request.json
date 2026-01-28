@@ -7,12 +7,6 @@
   "configuredTargets" : [
     {
       "guid" : "9de47d8c6b2e4ffc79a4de82887bd1676a04af8586e9d1e5d68385bef3f8e77d"
-    },
-    {
-      "guid" : "9de47d8c6b2e4ffc79a4de82887bd16740d147109fe8ec7bdd57edc431539fb9"
-    },
-    {
-      "guid" : "9de47d8c6b2e4ffc79a4de82887bd167887ceabccc8864c7e8c32be40156db5d"
     }
   ],
   "containerPath" : "/Users/whisperwire/InvisibleShield/invisguard/invisguard.xcodeproj",

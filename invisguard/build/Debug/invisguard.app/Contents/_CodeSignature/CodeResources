@@ -6,11 +6,11 @@
 	<dict>
 		<key>Resources/Metadata.appintents/extract.actionsdata</key>
 		<data>
-		JMI2lOJUPz/cXD4SkivO1j6197Y=
+		kiy7bO1Ko9kP/M2wYGp18Ub9vnc=
 		</data>
 		<key>Resources/Metadata.appintents/version.json</key>
 		<data>
-		oHmZga5LJQVc//cQW3VvTBnzmq8=
+		j/NvTP97PufO1WNIuID6c9Dbvfs=
 		</data>
 		<key>Resources/invisguard.momd/VersionInfo.plist</key>
 		<data>
@@ -35,87 +35,6 @@
 	</dict>
 	<key>files2</key>
 	<dict>
-		<key>Frameworks/Testing.framework</key>
-		<dict>
-			<key>cdhash</key>
-			<data>
-			3LK2Imjxswlf/pNjNUd3YM+QyHk=
-			</data>
-			<key>requirement</key>
-			<string>identifier "com.apple.dt.swift-testing" and anchor apple generic and certificate leaf[subject.CN] = "Apple Development: luffyf2025@icloud.com (8D8WG9XN9S)" and certificate 1[field.1.2.840.113635.100.6.2.1] /* exists */</string>
-		</dict>
-		<key>Frameworks/XCTAutomationSupport.framework</key>
-		<dict>
-			<key>cdhash</key>
-			<data>
-			2FnlyQwjsEdqb9/T3tMdXcYMByQ=
-			</data>
-			<key>requirement</key>
-			<string>identifier "com.apple.dt.XCTAutomationSupport" and anchor apple generic and certificate leaf[subject.CN] = "Apple Development: luffyf2025@icloud.com (8D8WG9XN9S)" and certificate 1[field.1.2.840.113635.100.6.2.1] /* exists */</string>
-		</dict>
-		<key>Frameworks/XCTest.framework</key>
-		<dict>
-			<key>cdhash</key>
-			<data>
-			Vf5QzDipdYg6T4Nj0MklFg1Wml8=
-			</data>
-			<key>requirement</key>
-			<string>identifier "com.apple.dt.XCTest" and anchor apple generic and certificate leaf[subject.CN] = "Apple Development: luffyf2025@icloud.com (8D8WG9XN9S)" and certificate 1[field.1.2.840.113635.100.6.2.1] /* exists */</string>
-		</dict>
-		<key>Frameworks/XCTestCore.framework</key>
-		<dict>
-			<key>cdhash</key>
-			<data>
-			6x1xllAefeb5eTxmoaBSalX6gzQ=
-			</data>
-			<key>requirement</key>
-			<string>identifier "com.apple.dt.XCTestCore" and anchor apple generic and certificate leaf[subject.CN] = "Apple Development: luffyf2025@icloud.com (8D8WG9XN9S)" and certificate 1[field.1.2.840.113635.100.6.2.1] /* exists */</string>
-		</dict>
-		<key>Frameworks/XCTestSupport.framework</key>
-		<dict>
-			<key>cdhash</key>
-			<data>
-			KpClEv512kCWim4jzoxrBiCV2Fk=
-			</data>
-			<key>requirement</key>
-			<string>identifier "com.apple.dt.XCTestSupport" and anchor apple generic and certificate leaf[subject.CN] = "Apple Development: luffyf2025@icloud.com (8D8WG9XN9S)" and certificate 1[field.1.2.840.113635.100.6.2.1] /* exists */</string>
-		</dict>
-		<key>Frameworks/XCUIAutomation.framework</key>
-		<dict>
-			<key>cdhash</key>
-			<data>
-			ZdWL3xZ/DqGe3uKAiLjR4mMawiU=
-			</data>
-			<key>requirement</key>
-			<string>identifier "com.apple.dt.XCUIAutomation" and anchor apple generic and certificate leaf[subject.CN] = "Apple Development: luffyf2025@icloud.com (8D8WG9XN9S)" and certificate 1[field.1.2.840.113635.100.6.2.1] /* exists */</string>
-		</dict>
-		<key>Frameworks/XCUnit.framework</key>
-		<dict>
-			<key>cdhash</key>
-			<data>
-			FDfpXBbCnhreoRA6avLUoeK6YIM=
-			</data>
-			<key>requirement</key>
-			<string>identifier "com.apple.dt.XCUnit" and anchor apple generic and certificate leaf[subject.CN] = "Apple Development: luffyf2025@icloud.com (8D8WG9XN9S)" and certificate 1[field.1.2.840.113635.100.6.2.1] /* exists */</string>
-		</dict>
-		<key>Frameworks/libXCTestBundleInject.dylib</key>
-		<dict>
-			<key>cdhash</key>
-			<data>
-			KL/AIgoJDy8vJ9HK0a427pTDWXI=
-			</data>
-			<key>requirement</key>
-			<string>identifier "libXCTestBundleInject-55554944fdc3c23f920e31af810f72ffb11a4a70" and anchor apple generic and certificate leaf[subject.CN] = "Apple Development: luffyf2025@icloud.com (8D8WG9XN9S)" and certificate 1[field.1.2.840.113635.100.6.2.1] /* exists */</string>
-		</dict>
-		<key>Frameworks/libXCTestSwiftSupport.dylib</key>
-		<dict>
-			<key>cdhash</key>
-			<data>
-			5ZbDy9/S/c2LynzHyyPJp43JjHk=
-			</data>
-			<key>requirement</key>
-			<string>identifier "libXCTestSwiftSupport-555549440c95367732153551905f8d038b7338ef" and anchor apple generic and certificate leaf[subject.CN] = "Apple Development: luffyf2025@icloud.com (8D8WG9XN9S)" and certificate 1[field.1.2.840.113635.100.6.2.1] /* exists */</string>
-		</dict>
 		<key>MacOS/__preview.dylib</key>
 		<dict>
 			<key>cdhash</key>
@@ -134,27 +53,18 @@
 			<key>requirement</key>
 			<string>identifier "invisguard.debug" and anchor apple generic and certificate leaf[subject.CN] = "Apple Development: luffyf2025@icloud.com (8D8WG9XN9S)" and certificate 1[field.1.2.840.113635.100.6.2.1] /* exists */</string>
 		</dict>
-		<key>PlugIns/invisguardTests.xctest</key>
-		<dict>
-			<key>cdhash</key>
-			<data>
-			1ARjkfI6mvR/JfYTVbyuRqAJzWo=
-			</data>
-			<key>requirement</key>
-			<string>identifier "WhisperWire.InvisibleShieldTests" and anchor apple generic and certificate leaf[subject.CN] = "Apple Development: luffyf2025@icloud.com (8D8WG9XN9S)" and certificate 1[field.1.2.840.113635.100.6.2.1] /* exists */</string>
-		</dict>
 		<key>Resources/Metadata.appintents/extract.actionsdata</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			wQl5E/3HED+sXAGs5Gu+0x5gq0LYIHx7ZNKCbyy9tdU=
+			zrRrToQH7trk1Ck6oJZxltrAhadj8kUtNxvF+I94FjQ=
 			</data>
 		</dict>
 		<key>Resources/Metadata.appintents/version.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			6LJbIO58DeKo5IvjGCfQzvIeSnq584I/VYy6Gt7JkpM=
+			hwkcETkj0nqqyOVVnohLEVbIqBsf+qkA/LW6yBrVzTk=
 			</data>
 		</dict>
 		<key>Resources/invisguard.momd/VersionInfo.plist</key>
@@ -196,7 +106,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			7WxT3TWdxBgCK17X1AyHpSgTlwpkQjErRKRwwNRLrWA=
+			11HNK2Ys66PSh01qffDuMZ36U9Uhd4Ns+Gym4+AgSpw=
 			</data>
 		</dict>
 	</dict>

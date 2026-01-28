@@ -9,7 +9,7 @@
 	<key>CFBundleExecutable</key>
 	<string>invisguard</string>
 	<key>CFBundleIdentifier</key>
-	<string>WhisperWire.InvisibleShield</string>
+	<string>com.matthall.invisguard</string>
 	<key>CFBundleInfoDictionaryVersion</key>
 	<string>6.0</string>
 	<key>CFBundleName</key>

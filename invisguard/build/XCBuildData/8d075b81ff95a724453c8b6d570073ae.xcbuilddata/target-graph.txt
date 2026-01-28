@@ -1,6 +1,0 @@
-Target dependency graph (3 targets)
-Target 'invisguardUITests' in project 'invisguard'
-➜ Explicit dependency on target 'invisguard' in project 'invisguard'
-Target 'invisguardTests' in project 'invisguard'
-➜ Explicit dependency on target 'invisguard' in project 'invisguard'
-Target 'invisguard' in project 'invisguard' (no dependencies)
